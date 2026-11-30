@@ -31,6 +31,7 @@ function jsonLd() {
     address: { '@type': 'PostalAddress', addressLocality: 'Balotra', addressRegion: 'Rajasthan', addressCountry: 'IN' },
     homeLocation: { '@type': 'Place', name: 'Balotra, Rajasthan, India' },
     nationality: { '@type': 'Country', name: 'India' },
+    parent: { '@type': 'Person', name: 'Indu Assudani', familyName: 'Assudani' },
     knowsAbout: TOOLKIT.flatMap((g) => g.tools).concat(['Android app development', 'Web development', 'Full-stack development', 'UI/UX design']),
     knowsLanguage: ['en', 'hi'],
     founder: { '@id': `${SITE}/#org` },

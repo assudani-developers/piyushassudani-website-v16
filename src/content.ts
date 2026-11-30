@@ -9,7 +9,7 @@ export const PERSON = {
   phone: '+91 94138 79444',
   whatsapp: 'https://wa.me/919413879444',
   socials: [
-    { label: 'GitHub', url: 'https://github.com/PiyushASSUDANI123' },
+    { label: 'GitHub', url: 'https://github.com/Piyush-assudani' },
     { label: 'LinkedIn', url: 'https://www.linkedin.com/in/piyush-assudani96/' },
     { label: 'Instagram', url: 'https://www.instagram.com/piyush_assudani96/' },
     { label: 'Assudani Group', url: 'https://assudanigroup.online' },
@@ -293,6 +293,7 @@ export const ABOUT = {
   ],
   facts: [
     ['Full name', 'Piyush Chandra Prakash Assudani'],
+    ['Mother', 'Indu Assudani'],
     ['Home', 'Balotra, Rajasthan, India'],
     ['Studying', 'Class 12 · PCM · DPS Balotra'],
     ['Founder', 'Assudani Group (Jodhpur & Balotra)'],

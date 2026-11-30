@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://www.piyushassudani.in/</loc>
-    <lastmod>2026-11-20</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <image:image><image:loc>https://www.piyushassudani.in/media/photos/portrait.jpg</image:loc></image:image>
@@ -36,7 +36,7 @@
   </url>
   <url>
     <loc>https://www.piyushassudani.in/about/</loc>
-    <lastmod>2026-11-20</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
     <image:image><image:loc>https://www.piyushassudani.in/media/photos/portrait.jpg</image:loc></image:image>
@@ -48,7 +48,7 @@
   </url>
   <url>
     <loc>https://www.piyushassudani.in/work/</loc>
-    <lastmod>2026-11-20</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
     <image:image><image:loc>https://www.piyushassudani.in/media/work/mrk.jpg</image:loc></image:image>
@@ -72,27 +72,27 @@
   </url>
   <url>
     <loc>https://www.piyushassudani.in/apps/</loc>
-    <lastmod>2026-11-20</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://www.piyushassudani.in/apps/atteni/</loc>
-    <lastmod>2026-11-20</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <image:image><image:loc>https://www.piyushassudani.in/media/apps/atteni-screen.jpg</image:loc></image:image>
   </url>
   <url>
     <loc>https://www.piyushassudani.in/apps/pypocket/</loc>
-    <lastmod>2026-11-20</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <image:image><image:loc>https://www.piyushassudani.in/media/apps/pypocket-poster.jpg</image:loc></image:image>
   </url>
   <url>
     <loc>https://www.piyushassudani.in/apps/perfect-bandhan/</loc>
-    <lastmod>2026-11-20</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <image:image><image:loc>https://www.piyushassudani.in/media/apps/bandhan-poster.jpg</image:loc></image:image>
@@ -102,19 +102,19 @@
   </url>
   <url>
     <loc>https://www.piyushassudani.in/contact/</loc>
-    <lastmod>2026-11-20</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://www.piyushassudani.in/privacy.html</loc>
-    <lastmod>2026-11-20</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.3</priority>
   </url>
   <url>
     <loc>https://www.piyushassudani.in/terms.html</loc>
-    <lastmod>2026-11-20</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.3</priority>
   </url>
